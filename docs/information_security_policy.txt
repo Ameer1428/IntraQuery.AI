@@ -1,0 +1,13 @@
+Title: Information Security Policy
+
+This document describes the company’s approach to protecting sensitive information and systems.
+
+Employees must ensure that all company data is accessed only through authorized devices and secure networks.
+
+Sharing confidential information with unauthorized individuals, including external parties, is strictly prohibited.
+
+Passwords must follow company security guidelines and should not be shared or reused across personal platforms.
+
+Employees must report any suspected data breach, phishing attempt, or security incident immediately to the IT security team.
+
+Use of public Wi-Fi networks for accessing company systems is discouraged unless connected through an approved VPN.
